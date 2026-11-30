@@ -1,0 +1,51 @@
+id,quantity,paper_value,tol_exact,tol_close,source
+panel.days,Days in analysis panel,1146,0,0,Manuscript Sec 3
+panel.hours,Hours in analysis panel,27504,0,0,Manuscript Sec 3
+panel.days_scada,Days from SCADA workbooks (2022-04 to 2023-12),635,0,0,Manuscript Sec 4.2
+panel.days_hourly,Days from hourly workbook (2024-01 to 2025-05),511,0,0,Manuscript Sec 4.2
+panel.capped_share,Share of hours with at least one block at the monthly price ceiling,0.177,0.0005,0.005,Manuscript Sec 1 and 2.4
+panel.mean_price,Mean hourly price (Rs/MWh),5187,0.5,10,Manuscript Sec 4.1
+panel.solar_mean,Mean solar over all hours (GW),12.9,0.05,0.2,Manuscript Sec 3.4
+panel.solar_max,Maximum hourly solar (GW),64.7,0.05,0.2,Manuscript Sec 3.4
+primary.b,Primary coefficient (log points per GW),-0.0095,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+primary.se,Primary SE (week-clustered),0.0028,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+primary.t,Primary t-statistic,-3.34,0.006,0.1,Run log SPEC_v2 2026-11-11
+primary.p_one_sided,Primary one-sided p (week-clustered t),0.0005,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+primary.ci_lo,Primary 95% CI lower bound,-0.0150,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+primary.ci_hi,Primary 95% CI upper bound,-0.0039,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+primary.pct_per_10GW,Primary effect (% price change per +10 GW),-9.0,0.06,0.5,Run log SPEC_v2 2026-11-11
+primary.se_day_cluster,Primary SE clustered by day,0.0021,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+primary.wcb_p_one,Wild cluster bootstrap one-sided p (Monte Carlo),0.0004,0.0001,0.0005,Run log SPEC_v2 2026-11-11
+primary.wcb_p_two,Wild cluster bootstrap two-sided p (Monte Carlo),0.0006,0.0001,0.0005,Run log SPEC_v2 2026-11-11
+primary.days,Primary days,1146,0,0,Run log SPEC_v2 2026-11-11
+primary.N,Primary observations,27504,0,0,Run log SPEC_v2 2026-11-11
+primary.G,Primary week clusters,166,0,0,Run log SPEC_v2 2026-11-11
+S1.b,S1 daytime hours 8-15 only,-0.0107,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S2.b,S2 no demand control,-0.0054,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S2.ci_lo,S2 CI lower,-0.0117,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S2.ci_hi,S2 CI upper,0.0008,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S3.b,S3 15-minute blocks (SCADA period),-0.0131,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S4.b,S4 solar as share of demand (per pp),-0.0136,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S6_same.b,S6 placebo model: same-hour solar of day t,-0.0118,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S6_lead.b,S6 placebo: next-day same-hour solar,0.0036,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S6_lead.se,S6 placebo SE,0.0024,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+S7.b,S7 drop capped hours,-0.0058,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S7.ci_lo,S7 CI lower,-0.0117,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S7.ci_hi,S7 CI upper,0.0001,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S8.b,S8 solar rescaled to POSOCO totals,-0.0091,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S9a.b,S9a SCADA period only,-0.0135,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S9a.N,S9a observations,15240,0,0,Manuscript Sec 4.2
+S9a.days,S9a days,635,0,0,Manuscript Sec 4.2
+S9b.b,S9b hourly-file period only,-0.0072,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S9b.ci_lo,S9b CI lower,-0.0159,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S9b.ci_hi,S9b CI upper,0.0016,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S9b.N,S9b observations,12264,0,0,Manuscript Sec 4.2
+S9b.days,S9b days,511,0,0,Manuscript Sec 4.2
+S10.b,S10 hourly-file timestamps shifted one hour,-0.0068,0.00006,0.0005,Run log SPEC_v2 2026-11-11
+S5.peak_hour,S5 hour with the most negative hourly coefficient,7,0,0,Run log SPEC_v2 2026-11-11
+S5.peak_b,S5 coefficient at that hour,-0.043,0.0006,0.003,Run log SPEC_v2 2026-11-11
+power.pooled,Pooled minimum detectable effect (per GW),0.0080,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+power.daytime,Daytime-only minimum detectable effect,0.0075,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+power.nocontrols,No-controls minimum detectable effect,0.0089,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+power.scada,SCADA-period minimum detectable effect,0.0085,0.00006,0.0003,Run log SPEC_v2 2026-11-11
+power.hourly,Hourly-file-period minimum detectable effect,0.0123,0.00006,0.0003,Run log SPEC_v2 2026-11-11

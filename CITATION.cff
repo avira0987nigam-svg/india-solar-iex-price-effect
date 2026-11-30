@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the paper once it is published."
+title: "Replication package: Solar generation and day-ahead electricity prices in India"
+type: software
+authors:
+  - family-names: Nigam
+    given-names: Khushi
+version: 0.1.0
+date-released: 2026-11-21
+license: MIT
+repository-code: "https://github.com/avira0987nigam-svg/india-solar-iex-price-effect"
+keywords:
+  - electricity markets
+  - solar power
+  - merit-order effect
+  - India
+  - replication

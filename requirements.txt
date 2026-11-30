@@ -1,0 +1,5 @@
+# Versions the package was tested with (Python 3.13). Other versions may work but are untested.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+openpyxl==3.1.5
