@@ -1,0 +1,1 @@
+# india-solar-iex-price-effect
